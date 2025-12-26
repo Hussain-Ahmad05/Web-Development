@@ -1,0 +1,147 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+header {
+    height: 45px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav>ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+nav>ul>li>a {
+    text-decoration: none;
+    color: black;
+    font-size: large;
+}
+nav>ul>li {
+    list-style: none;
+}
+nav>ul>li>a:hover {
+    color: rgb(0, 4, 255);
+}
+img {
+    padding: 0%;
+    margin: 0%;
+}
+.header {
+    text-align: center;
+    font-size: 2em;
+    padding-top: 80px;
+    font-weight: 100;
+}
+/* .side img{
+    display: flex;
+    width: 85%;
+    margin: auto;
+    gap: 30px;
+}
+.side text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+.Container {
+    display: flex;
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+    padding-top: 80px;
+}
+.side-text {
+    width: 50%;
+    font-size: 1.5em;
+}
+footer{
+    height: 200px;
+    padding-top: 50px;
+    margin-top: 50px;
+    background-color: #30313C;
+     color: white;
+    
+}
+.footer{
+    display: flex;
+    gap: 500px;
+    padding-left: 100px;
+    padding-bottom: 70px;
+}
+.link>ul{
+    display: flex;
+    gap: 30px;
+    padding-top: 40px;
+}
+.link>ul>li>a{
+    text-decoration: none;
+    color: white;
+}
+.link>ul>li{
+    list-style: none;
+}
+.link>ul>li>a:hover{
+    color: rgb(109, 109, 253);
+}
+.FOLLOW{
+    padding-bottom: 20px;
+}
+.anchor{
+    color: white;
+    font-size: 2.5em;
+   text-decoration: none;
+}
+.anchor:hover{
+   color: rgb(75, 75, 236);
+}
+.copy{
+    text-align: center;
+    padding-bottom: 0%;
+}
+span{
+   color: rgb(75, 75, 236); 
+}
+.banner{
+    position: relative;
+}
+.banner-text{
+    position: absolute;
+    top: 100px;
+    left: 110px;
+    font-size: 3em;
+    color:white;
+}
+.section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 80px;
+}
+.border{
+    border: 1px solid black;
+}
+.text{
+    text-align: center;
+}
+.section-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.section-2{
+    display: flex;
+    padding-top: 10px;
+    padding-left: 63px;
+    align-items: start;
+    justify-content: start
+  
+    
+}
